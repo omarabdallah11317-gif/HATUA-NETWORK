@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: GhostWhite;
+    color: DarkSlateGray;
+}
+
+.container-main {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: White;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.menu-bar {
+    background: SlateBlue;
+    text-align: center;
+    width: 100%;
+    position: relative;
+    z-index: 1000;
+}
+
+.menu-bar ul {
+    display: inline-flex;
+    list-style: none;
+    color: White;
+}
+
+.menu-bar ul li {
+    width: 130px;
+    margin: 10px;
+    padding: 15px;
+    position: relative; 
+}
+
+.menu-bar ul li a {
+    text-decoration: none;
+    color: Gold; 
+    font-weight: 600;
+}
+
+.menu-bar ul li:hover {
+    background: MediumSlateBlue;
+    border-radius: 8px;
+}
+
+.sub-menu-1 {
+    display: none; 
+    position: absolute;
+    left: 0;
+    top: 100%; 
+    background: SlateBlue;
+    z-index: 9999; 
+    border-radius: 0 0 8px 8px;
+    min-width: 200px;
+}
+
+.menu-bar ul li:hover .sub-menu-1 {
+    display: block; 
+}
+
+.sub-menu-1 ul {
+    display: block;
+    margin: 10px;
+}
+
+.sub-menu-1 ul li {
+    width: 100%;
+    padding: 12px;
+    border-bottom: 1px dotted rgba(255,255,255,0.2);
+    text-align: left;
+}
+
+#courseSearch {
+    border: 2px solid DarkOrange !important; 
+    background-color: FloralWhite;
+    border-radius: 25px;
+}
+
+.section-content { 
+    display: none; 
+}
+
+.section-content.active { 
+    display: block; 
+}
+
+.btn-success { 
+    background: ForestGreen !important; 
+    border: none !important; 
+    color: White; 
+    padding: 8px 20px; 
+    border-radius: 5px; 
+    cursor: pointer;
+}
+
+.btn-view {
+    color: DodgerBlue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.text-danger-custom { 
+    color: IndianRed !important; 
+    font-weight: bold; 
+}
+
+.table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.table td, .table th {
+    padding: 12px;
+    border-bottom: 1px solid LightGray;
+}
